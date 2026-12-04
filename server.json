@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.video2mp4/video2mp4",
+  "title": "video2mp4",
+  "description": "Save TikTok, YouTube, Instagram, X or Facebook video links as MP4/MP3 with paid credits.",
+  "websiteUrl": "https://video2mp4.com/mcp/",
+  "version": "1.0.0",
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.video2mp4.com/mcp" }]
+}
